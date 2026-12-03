@@ -3,7 +3,7 @@
 Reads results/summary.csv, results/winners.json (auto-selected winners, so the
 report never hard-codes them), results/cleaning_stats.json, and the three plots in
 results/, then writes results/BaoCao_TinyML_ECG.docx — a TEMPLATE, not the live report
-(that is docs/BaoCaoDuAn.docx, hand-maintained). Run from repo root:
+(the hand-maintained report is kept outside the repository). Run from repo root:
     PYTHONPATH=. ./env/bin/python tools/make_report.py
 """
 import csv
